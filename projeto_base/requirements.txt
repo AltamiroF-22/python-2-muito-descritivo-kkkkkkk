@@ -1,0 +1,33 @@
+"""
+REQUIREMENTS - DEPENDÊNCIAS DO PROJETO
+=======================================
+
+Este arquivo lista todas as dependências necessárias para o projeto.
+Use: pip install -r requirements.txt
+"""
+
+# Framework Web
+fastapi==0.118.0
+uvicorn==0.37.0
+
+# Banco de Dados
+sqlalchemy==2.0.43
+alembic==1.16.5
+
+# Validação de Dados
+pydantic==2.11.9
+
+# Configurações
+python-dotenv==1.1.1
+
+# Testes
+pytest==8.4.2
+
+# Formatação e Linting
+black==25.9.0
+flake8==7.3.0
+mypy==1.18.2
+
+# Dependências implícitas importantes
+typing-extensions==4.15.0
+starlette==0.48.0
